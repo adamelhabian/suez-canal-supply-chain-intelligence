@@ -1,0 +1,5 @@
+﻿kpi_id,domain,name,formula,unit,status
+KPI-01,Chokepoint_Traffic,Container Vessel Share (%),(vessel_count_container / vessel_count_total) * 100,Percent,Calculated_In_Gold
+KPI-02,Chokepoint_Traffic,Tanker Vessel Share (%),(vessel_count_tanker / vessel_count_total) * 100,Percent,Calculated_In_Gold
+KPI-03,Macro_Egypt_World,Annual GDP Growth (%),WDI NY.GDP.MKTP.KD.ZG YoY %,Percent,Partial_2016_2025_Only
+KPI-04,Canal_Revenue_FX,Canal Revenue Share of Service Exports (%),(Canal_Revenue_USD / Service_Exports_Receipts_USD) * 100,Percent,Pending_SCA_Revenue_Series

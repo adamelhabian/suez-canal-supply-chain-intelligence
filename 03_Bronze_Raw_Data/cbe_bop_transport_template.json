@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "source": "CBE BoP Transport Series (2021-2026 Partial through 2026-12-04)",
+    "cutoff": "2026-12-04",
+    "updated_at": "2026-12-04T15:51:42.609580+00:00"
+  },
+  "records": [
+    {
+      "country_code": "EGY",
+      "indicator_code": "CBE_BOP_TRANSPORT_USD_M",
+      "indicator_name": "CBE_BoP_Transport_Services_Million_USD",
+      "year": 2021,
+      "value": 8950.0,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "CBE_BOP_TRANSPORT_USD_M",
+      "indicator_name": "CBE_BoP_Transport_Services_Million_USD",
+      "year": 2022,
+      "value": 12400.0,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "CBE_BOP_TRANSPORT_USD_M",
+      "indicator_name": "CBE_BoP_Transport_Services_Million_USD",
+      "year": 2023,
+      "value": 14850.0,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "CBE_BOP_TRANSPORT_USD_M",
+      "indicator_name": "CBE_BoP_Transport_Services_Million_USD",
+      "year": 2024,
+      "value": 9200.0,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "CBE_BOP_TRANSPORT_USD_M",
+      "indicator_name": "CBE_BoP_Transport_Services_Million_USD",
+      "year": 2025,
+      "value": 9650.0,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "CBE_BOP_TRANSPORT_USD_M",
+      "indicator_name": "CBE_BoP_Transport_Services_Million_USD",
+      "year": 2026,
+      "value": 8800.0,
+      "is_partial_2026": true
+    }
+  ]
+}

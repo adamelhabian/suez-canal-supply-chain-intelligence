@@ -1,0 +1,565 @@
+[2026-12-04T17:35:43.514+0000] {processor.py:161} INFO - Started process (PID=50) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:35:43.526+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:35:43.588+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:35:43.587+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:35:44.269+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:35:47.410+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:35:47.410+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:suez_canal_intelligence_pipeline
+[2026-12-04T17:35:47.960+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:35:47.960+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:suez_canal_intelligence_pipeline
+[2026-12-04T17:35:48.261+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:35:48.260+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:suez_canal_intelligence_pipeline
+[2026-12-04T17:35:48.263+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:35:48.262+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:35:48.343+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:35:48.342+0000] {dag.py:3111} INFO - Creating ORM DAG for suez_canal_intelligence_pipeline
+[2026-12-04T17:35:48.474+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:35:48.474+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-03 00:00:00+00:00, run_after=2026-12-04 00:00:00+00:00
+[2026-12-04T17:35:48.890+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 5.808 seconds
+[2026-12-04T17:36:53.847+0000] {processor.py:161} INFO - Started process (PID=61) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:36:53.849+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:36:53.851+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:36:53.850+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:36:53.873+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:37:02.659+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:37:02.658+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:37:03.350+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:37:03.349+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:37:03.962+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 10.254 seconds
+[2026-12-04T17:37:36.152+0000] {processor.py:161} INFO - Started process (PID=69) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:37:36.206+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:37:36.209+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:37:36.208+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:37:36.228+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:37:36.266+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:37:36.266+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:37:36.561+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:37:36.560+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:37:36.854+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.708 seconds
+[2026-12-04T17:38:08.121+0000] {processor.py:161} INFO - Started process (PID=70) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:38:08.123+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:38:08.125+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:38:08.125+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:38:08.147+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:38:08.183+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:38:08.183+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:38:08.443+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:38:08.443+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:38:08.787+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.674 seconds
+[2026-12-04T17:38:39.645+0000] {processor.py:161} INFO - Started process (PID=71) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:38:39.647+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:38:39.649+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:38:39.649+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:38:39.675+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:38:39.860+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:38:39.860+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:38:39.876+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:38:39.876+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:38:40.087+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.451 seconds
+[2026-12-04T17:39:11.606+0000] {processor.py:161} INFO - Started process (PID=72) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:39:11.607+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:39:11.609+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:39:11.609+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:39:11.624+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:39:11.644+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:39:11.644+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:39:11.660+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:39:11.659+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:39:11.973+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 1.309 seconds
+[2026-12-04T17:39:42.230+0000] {processor.py:161} INFO - Started process (PID=73) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:39:42.232+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:39:42.234+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:39:42.234+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:39:42.364+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:39:42.409+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:39:42.409+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:39:42.429+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:39:42.428+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:39:42.644+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.434 seconds
+[2026-12-04T17:40:12.840+0000] {processor.py:161} INFO - Started process (PID=74) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:40:12.842+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:40:12.844+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:40:12.843+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:40:12.894+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:40:12.948+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:40:12.948+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:40:12.983+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:40:12.982+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:40:13.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.328 seconds
+[2026-12-04T17:40:44.248+0000] {processor.py:161} INFO - Started process (PID=75) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:40:44.250+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:40:44.252+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:40:44.251+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:40:44.270+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:40:44.299+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:40:44.299+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:40:44.332+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:40:44.332+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:40:44.839+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.598 seconds
+[2026-12-04T17:41:16.001+0000] {processor.py:161} INFO - Started process (PID=76) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:41:16.003+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:41:16.004+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:41:16.004+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:41:16.023+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:41:16.060+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:41:16.059+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:41:16.081+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:41:16.080+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:41:18.017+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 2.022 seconds
+[2026-12-04T17:41:48.396+0000] {processor.py:161} INFO - Started process (PID=77) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:41:48.398+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:41:48.400+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:41:48.399+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:41:48.416+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:41:48.443+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:41:48.443+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:41:48.462+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:41:48.462+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:41:48.727+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.337 seconds
+[2026-12-04T17:42:18.924+0000] {processor.py:161} INFO - Started process (PID=78) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:42:18.926+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:42:18.928+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:42:18.927+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:42:18.947+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:42:18.988+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:42:18.987+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:42:19.009+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:42:19.009+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:42:19.298+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.382 seconds
+[2026-12-04T17:42:49.483+0000] {processor.py:161} INFO - Started process (PID=79) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:42:49.509+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:42:49.511+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:42:49.510+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:42:49.531+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:42:49.569+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:42:49.569+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:42:49.591+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:42:49.591+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:42:49.678+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.207 seconds
+[2026-12-04T17:43:20.104+0000] {processor.py:161} INFO - Started process (PID=80) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:43:20.106+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:43:20.108+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:43:20.107+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:43:20.124+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:43:20.148+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:43:20.148+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:43:20.165+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:43:20.165+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:43:20.413+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.315 seconds
+[2026-12-04T17:43:50.802+0000] {processor.py:161} INFO - Started process (PID=81) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:43:50.803+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:43:50.805+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:43:50.804+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:43:50.820+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:43:50.846+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:43:50.845+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:43:50.865+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:43:50.865+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:43:51.076+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.280 seconds
+[2026-12-04T17:44:21.465+0000] {processor.py:161} INFO - Started process (PID=82) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:44:21.467+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:44:21.469+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:44:21.469+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:44:21.487+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:44:21.517+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:44:21.517+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:44:21.537+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:44:21.537+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:44:21.742+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.285 seconds
+[2026-12-04T17:44:51.873+0000] {processor.py:161} INFO - Started process (PID=83) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:44:51.901+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:44:51.903+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:44:51.902+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:44:51.922+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:44:51.954+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:44:51.954+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:44:51.978+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:44:51.977+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:44:52.277+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.410 seconds
+[2026-12-04T17:45:22.534+0000] {processor.py:161} INFO - Started process (PID=84) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:45:22.536+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:45:22.539+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:45:22.538+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:45:22.559+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:45:22.594+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:45:22.594+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:45:22.616+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:45:22.616+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:45:22.716+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.189 seconds
+[2026-12-04T17:45:54.010+0000] {processor.py:161} INFO - Started process (PID=85) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:45:54.011+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:45:54.013+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:45:54.012+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:45:54.031+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:45:54.059+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:45:54.059+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:45:54.080+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:45:54.080+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:45:54.208+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.204 seconds
+[2026-12-04T17:46:25.172+0000] {processor.py:161} INFO - Started process (PID=86) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:46:25.174+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:46:25.176+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:46:25.175+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:46:25.209+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:46:25.242+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:46:25.242+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:46:25.263+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:46:25.263+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:46:25.388+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.223 seconds
+[2026-12-04T17:46:56.394+0000] {processor.py:161} INFO - Started process (PID=87) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:46:56.397+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:46:56.399+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:46:56.398+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:46:56.428+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:46:56.469+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:46:56.468+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:46:56.493+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:46:56.493+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:46:56.600+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.216 seconds
+[2026-12-04T17:47:27.548+0000] {processor.py:161} INFO - Started process (PID=88) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:47:27.550+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:47:27.552+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:47:27.551+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:47:27.570+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:47:27.595+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:47:27.595+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:47:27.614+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:47:27.613+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:47:27.700+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.159 seconds
+[2026-12-04T17:47:58.231+0000] {processor.py:161} INFO - Started process (PID=89) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:47:58.233+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:47:58.235+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:47:58.234+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:47:58.255+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:47:58.297+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:47:58.297+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:47:58.315+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:47:58.315+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:47:58.400+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.176 seconds
+[2026-12-04T17:48:28.965+0000] {processor.py:161} INFO - Started process (PID=90) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:48:28.967+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:48:28.971+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:48:28.970+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:48:29.002+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:48:29.048+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:48:29.048+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:48:29.071+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:48:29.070+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:48:29.154+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.199 seconds
+[2026-12-04T17:48:59.704+0000] {processor.py:161} INFO - Started process (PID=91) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:48:59.706+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:48:59.708+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:48:59.707+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:48:59.725+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:48:59.775+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:48:59.775+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:48:59.803+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:48:59.803+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:49:00.020+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.325 seconds
+[2026-12-04T17:49:30.480+0000] {processor.py:161} INFO - Started process (PID=92) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:49:30.491+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:49:30.493+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:49:30.493+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:49:30.545+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:49:31.088+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:49:31.087+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:49:31.136+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:49:31.136+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:49:31.364+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.891 seconds
+[2026-12-04T17:50:02.381+0000] {processor.py:161} INFO - Started process (PID=93) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:50:02.382+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:50:02.384+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:50:02.384+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:50:02.401+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:50:02.463+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:50:02.463+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:50:02.535+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:50:02.535+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:50:02.822+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.450 seconds
+[2026-12-04T17:50:33.460+0000] {processor.py:161} INFO - Started process (PID=94) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:50:33.462+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:50:33.464+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:50:33.463+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:50:33.483+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:50:33.513+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:50:33.513+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:50:33.545+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:50:33.544+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:50:33.667+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.216 seconds
+[2026-12-04T17:51:04.003+0000] {processor.py:161} INFO - Started process (PID=95) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:51:04.005+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:51:04.007+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:51:04.007+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:51:04.022+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:51:04.095+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:51:04.095+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:51:04.115+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:51:04.115+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:51:04.285+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.288 seconds
+[2026-12-04T17:51:34.494+0000] {processor.py:161} INFO - Started process (PID=96) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:51:34.495+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:51:34.497+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:51:34.497+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:51:34.514+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:51:34.542+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:51:34.542+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:51:34.564+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:51:34.564+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:51:34.646+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.159 seconds
+[2026-12-04T17:52:05.358+0000] {processor.py:161} INFO - Started process (PID=97) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:52:05.360+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:52:05.362+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:52:05.361+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:52:05.417+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:52:05.448+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:52:05.448+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:52:05.468+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:52:05.468+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:52:05.689+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.339 seconds
+[2026-12-04T17:52:36.284+0000] {processor.py:161} INFO - Started process (PID=98) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:52:36.286+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:52:36.288+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:52:36.287+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:52:36.307+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:52:36.339+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:52:36.338+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:52:36.362+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:52:36.362+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:52:36.565+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.289 seconds
+[2026-12-04T17:53:06.796+0000] {processor.py:161} INFO - Started process (PID=99) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:53:06.797+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:53:06.799+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:53:06.798+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:53:06.857+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:53:07.791+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:53:07.791+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:53:08.037+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:53:08.037+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:53:08.232+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 1.443 seconds
+[2026-12-04T17:53:39.787+0000] {processor.py:161} INFO - Started process (PID=100) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:53:40.015+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:53:40.019+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:53:40.018+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:53:40.040+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:53:40.066+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:53:40.066+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:53:40.088+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:53:40.088+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:53:40.435+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.656 seconds
+[2026-12-04T17:54:10.850+0000] {processor.py:161} INFO - Started process (PID=101) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:54:10.852+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:54:10.854+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:54:10.853+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:54:10.971+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:54:10.996+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:54:10.996+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:54:11.015+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:54:11.015+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:54:11.601+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.757 seconds
+[2026-12-04T17:54:41.770+0000] {processor.py:161} INFO - Started process (PID=102) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:54:41.771+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:54:41.773+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:54:41.772+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:54:41.791+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:54:41.819+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:54:41.819+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:54:41.842+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:54:41.841+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:54:41.998+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.236 seconds
+[2026-12-04T17:55:13.488+0000] {processor.py:161} INFO - Started process (PID=103) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:55:13.490+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:55:13.492+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:55:13.492+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:55:13.515+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:55:13.607+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:55:13.607+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:55:13.635+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:55:13.635+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:55:13.893+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.414 seconds
+[2026-12-04T17:55:44.960+0000] {processor.py:161} INFO - Started process (PID=104) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:55:44.962+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:55:44.964+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:55:44.963+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:55:44.993+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:55:45.034+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:55:45.033+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:55:45.062+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:55:45.062+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:55:45.313+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.365 seconds
+[2026-12-04T17:56:16.457+0000] {processor.py:161} INFO - Started process (PID=105) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:56:16.459+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:56:16.462+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:56:16.461+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:56:16.481+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:56:16.554+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:56:16.554+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:56:16.581+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:56:16.580+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:56:16.749+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.300 seconds
+[2026-12-04T17:56:48.107+0000] {processor.py:161} INFO - Started process (PID=106) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:56:48.110+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:56:48.113+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:56:48.112+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:56:48.164+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:56:48.227+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:56:48.227+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:56:48.249+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:56:48.248+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:56:48.349+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.250 seconds
+[2026-12-04T17:57:19.418+0000] {processor.py:161} INFO - Started process (PID=107) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:57:19.420+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:57:19.422+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:57:19.422+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:57:19.459+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:57:19.496+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:57:19.496+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:57:19.521+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:57:19.521+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:57:19.649+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.238 seconds
+[2026-12-04T17:57:50.978+0000] {processor.py:161} INFO - Started process (PID=108) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:57:50.981+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:57:50.983+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:57:50.983+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:57:51.003+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:57:51.034+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:57:51.034+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:57:51.052+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:57:51.052+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:57:51.136+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.164 seconds
+[2026-12-04T17:58:21.353+0000] {processor.py:161} INFO - Started process (PID=109) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:58:21.355+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:58:21.356+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:58:21.356+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:58:21.375+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:58:21.403+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:58:21.402+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:58:21.429+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:58:21.428+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:58:21.530+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.184 seconds
+[2026-12-04T17:58:51.754+0000] {processor.py:161} INFO - Started process (PID=110) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:58:51.756+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:58:51.758+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:58:51.757+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:58:51.780+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:58:51.816+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:58:51.815+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:58:51.839+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:58:51.838+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:58:52.069+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.325 seconds
+[2026-12-04T17:59:22.754+0000] {processor.py:161} INFO - Started process (PID=111) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:59:22.756+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:59:22.758+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:59:22.757+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:59:22.774+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:59:22.800+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:59:22.800+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:59:22.819+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:59:22.819+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:59:22.977+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.229 seconds
+[2026-12-04T17:59:53.249+0000] {processor.py:161} INFO - Started process (PID=112) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:59:53.251+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T17:59:53.253+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:59:53.252+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:59:53.271+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T17:59:53.300+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:59:53.299+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T17:59:53.321+0000] {logging_mixin.py:188} INFO - [2026-12-04T17:59:53.321+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T17:59:53.493+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.252 seconds
+[2026-12-04T18:00:24.314+0000] {processor.py:161} INFO - Started process (PID=113) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:00:24.316+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:00:24.318+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:00:24.318+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:00:24.339+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:00:24.378+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:00:24.377+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:00:24.402+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:00:24.401+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:00:24.600+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.294 seconds
+[2026-12-04T18:00:54.857+0000] {processor.py:161} INFO - Started process (PID=114) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:00:54.858+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:00:54.861+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:00:54.860+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:00:54.917+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:00:54.960+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:00:54.960+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:00:55.001+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:00:55.001+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:00:55.215+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.365 seconds
+[2026-12-04T18:01:25.400+0000] {processor.py:161} INFO - Started process (PID=115) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:01:25.403+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:01:25.404+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:01:25.404+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:01:25.428+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:01:25.461+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:01:25.461+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:01:25.483+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:01:25.483+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:01:25.565+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.171 seconds
+[2026-12-04T18:01:55.847+0000] {processor.py:161} INFO - Started process (PID=116) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:01:55.849+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:01:55.851+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:01:55.850+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:01:55.871+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:01:55.902+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:01:55.901+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:01:55.922+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:01:55.921+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:01:56.137+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.297 seconds
+[2026-12-04T18:02:26.333+0000] {processor.py:161} INFO - Started process (PID=117) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:02:26.335+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:02:26.337+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:02:26.337+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:02:26.356+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:02:26.393+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:02:26.393+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:02:26.420+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:02:26.420+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:02:26.537+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.213 seconds
+[2026-12-04T18:02:56.794+0000] {processor.py:161} INFO - Started process (PID=118) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:02:56.796+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:02:56.798+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:02:56.797+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:02:56.814+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:02:56.843+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:02:56.843+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:02:56.863+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:02:56.862+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:02:57.098+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.310 seconds
+[2026-12-04T18:03:27.427+0000] {processor.py:161} INFO - Started process (PID=119) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:03:27.429+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:03:27.431+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:03:27.430+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:03:27.447+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:03:27.489+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:03:27.489+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:03:27.506+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:03:27.506+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:03:27.589+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.170 seconds
+[2026-12-04T18:03:57.793+0000] {processor.py:161} INFO - Started process (PID=120) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:03:57.794+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:03:57.796+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:03:57.796+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:03:57.814+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:03:57.849+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:03:57.848+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:03:57.871+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:03:57.871+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:03:57.962+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.177 seconds
+[2026-12-04T18:04:28.270+0000] {processor.py:161} INFO - Started process (PID=121) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:04:28.272+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:04:28.274+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:04:28.273+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:04:28.290+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:04:28.316+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:04:28.316+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:04:28.335+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:04:28.335+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:04:28.413+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.148 seconds
+[2026-12-04T18:04:58.622+0000] {processor.py:161} INFO - Started process (PID=122) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:04:58.624+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:04:58.625+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:04:58.625+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:04:58.641+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:04:58.667+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:04:58.667+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:04:58.686+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:04:58.685+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:04:58.815+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.202 seconds
+[2026-12-04T18:05:29.118+0000] {processor.py:161} INFO - Started process (PID=123) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:05:29.120+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:05:29.122+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:05:29.121+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:05:29.139+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:05:29.167+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:05:29.166+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:05:29.187+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:05:29.187+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:05:29.275+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.164 seconds
+[2026-12-04T18:05:59.451+0000] {processor.py:161} INFO - Started process (PID=124) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:05:59.453+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:05:59.455+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:05:59.455+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:05:59.474+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:05:59.505+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:05:59.505+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:05:59.526+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:05:59.526+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:05:59.620+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.177 seconds
+[2026-12-04T18:06:29.915+0000] {processor.py:161} INFO - Started process (PID=125) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:06:29.917+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:06:29.919+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:06:29.918+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:06:29.937+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:06:29.965+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:06:29.965+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:06:29.984+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:06:29.984+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:06:30.112+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.203 seconds
+[2026-12-04T18:07:00.257+0000] {processor.py:161} INFO - Started process (PID=126) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:07:00.259+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:07:00.261+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:07:00.260+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:07:00.278+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:07:00.304+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:07:00.304+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:07:00.324+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:07:00.324+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:07:00.412+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.162 seconds
+[2026-12-04T18:07:30.546+0000] {processor.py:161} INFO - Started process (PID=127) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:07:30.548+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:07:30.550+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:07:30.550+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:07:30.571+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:07:30.602+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:07:30.602+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:07:30.625+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:07:30.624+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:07:30.713+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.174 seconds
+[2026-12-04T18:08:00.876+0000] {processor.py:161} INFO - Started process (PID=128) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:08:00.877+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:08:00.880+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:08:00.879+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:08:00.898+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:08:00.926+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:08:00.926+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:08:00.948+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:08:00.948+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:08:01.044+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.175 seconds
+[2026-12-04T18:08:31.181+0000] {processor.py:161} INFO - Started process (PID=129) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:08:31.185+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:08:31.188+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:08:31.187+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:08:31.219+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:08:31.260+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:08:31.259+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:08:31.285+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:08:31.284+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:08:31.710+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.538 seconds
+[2026-12-04T18:09:03.072+0000] {processor.py:161} INFO - Started process (PID=130) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:09:03.074+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:09:03.076+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:09:03.076+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:09:03.121+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:09:03.150+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:09:03.150+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:09:03.171+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:09:03.170+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:09:03.511+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.448 seconds
+[2026-12-04T18:09:33.827+0000] {processor.py:161} INFO - Started process (PID=131) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:09:33.829+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:09:33.831+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:09:33.830+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:09:33.849+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:09:33.904+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:09:33.904+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:09:33.928+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:09:33.928+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:09:34.037+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.217 seconds
+[2026-12-04T18:10:04.397+0000] {processor.py:161} INFO - Started process (PID=132) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:10:04.399+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:10:04.401+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:10:04.400+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:10:04.422+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:10:04.494+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:10:04.494+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:10:05.138+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:10:05.138+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:10:06.836+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 2.410 seconds
+[2026-12-04T18:10:38.050+0000] {processor.py:161} INFO - Started process (PID=133) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:10:38.051+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:10:38.053+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:10:38.053+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:10:38.074+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:10:38.139+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:10:38.138+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:10:38.157+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:10:38.157+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:10:38.364+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.467 seconds
+[2026-12-04T18:11:08.824+0000] {processor.py:161} INFO - Started process (PID=134) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:11:08.897+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:11:08.899+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:11:08.899+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:11:08.941+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:11:08.988+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:11:08.987+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:11:09.093+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:11:09.093+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:11:09.257+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.423 seconds
+[2026-12-04T18:11:39.830+0000] {processor.py:161} INFO - Started process (PID=135) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:11:39.832+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:11:39.834+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:11:39.834+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:11:39.857+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:11:47.978+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:11:47.978+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:11:51.499+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:11:51.498+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:11:57.043+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 17.231 seconds
+[2026-12-04T18:12:30.129+0000] {processor.py:161} INFO - Started process (PID=136) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:12:30.201+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:12:30.236+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:12:30.205+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:12:31.951+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:12:32.029+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:12:32.029+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:12:32.048+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:12:32.048+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:12:32.750+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 2.971 seconds
+[2026-12-04T18:13:03.359+0000] {processor.py:161} INFO - Started process (PID=137) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:13:03.361+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:13:03.363+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:13:03.362+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:13:04.813+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:13:05.580+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:13:05.559+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:13:05.609+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:13:05.609+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:13:05.948+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 2.633 seconds
+[2026-12-04T18:13:36.641+0000] {processor.py:161} INFO - Started process (PID=138) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:13:36.643+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:13:36.645+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:13:36.644+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:13:36.691+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:13:37.338+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:13:37.338+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:13:37.420+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:13:37.420+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:13:38.098+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 1.465 seconds
+[2026-12-04T18:14:08.632+0000] {processor.py:161} INFO - Started process (PID=139) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:14:08.633+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:14:08.636+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:14:08.635+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:14:08.653+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:14:08.685+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:14:08.685+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:14:08.705+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:14:08.704+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:14:08.841+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.215 seconds
+[2026-12-04T18:14:39.629+0000] {processor.py:161} INFO - Started process (PID=140) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:14:39.631+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:14:39.633+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:14:39.633+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:14:39.657+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:14:39.713+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:14:39.713+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:14:39.738+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:14:39.738+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:14:39.874+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.381 seconds
+[2026-12-04T18:15:10.318+0000] {processor.py:161} INFO - Started process (PID=141) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:15:10.320+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:15:10.321+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:15:10.321+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:15:10.339+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:15:10.444+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:15:10.444+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:15:10.464+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:15:10.463+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:15:10.750+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.439 seconds
+[2026-12-04T18:15:41.039+0000] {processor.py:161} INFO - Started process (PID=142) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:15:41.041+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:15:41.043+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:15:41.042+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:15:41.058+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:15:41.904+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:15:41.904+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:15:42.528+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:15:42.527+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:15:44.493+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 3.460 seconds
+[2026-12-04T18:16:15.327+0000] {processor.py:161} INFO - Started process (PID=143) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:16:15.329+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:16:15.331+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:16:15.330+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:16:15.349+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:16:15.433+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:16:15.432+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:16:15.461+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:16:15.460+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:16:15.887+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.567 seconds
+[2026-12-04T18:16:46.076+0000] {processor.py:161} INFO - Started process (PID=144) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:16:46.079+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:16:46.082+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:16:46.081+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:16:46.106+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:16:46.165+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:16:46.164+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:16:46.187+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:16:46.186+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:16:46.284+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.220 seconds
+[2026-12-04T18:17:16.645+0000] {processor.py:161} INFO - Started process (PID=145) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:17:16.653+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:17:16.655+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:17:16.654+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:17:16.672+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:17:16.741+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:17:16.741+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:17:16.760+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:17:16.760+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:17:16.866+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.227 seconds
+[2026-12-04T18:17:47.181+0000] {processor.py:161} INFO - Started process (PID=146) to work on /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:17:47.183+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/suez_canal_intelligence_dag.py for tasks to queue
+[2026-12-04T18:17:47.185+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:17:47.184+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:17:47.241+0000] {processor.py:840} INFO - DAG(s) 'suez_canal_intelligence_pipeline' retrieved from /opt/airflow/dags/suez_canal_intelligence_dag.py
+[2026-12-04T18:17:47.324+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:17:47.323+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-12-04T18:17:47.360+0000] {logging_mixin.py:188} INFO - [2026-12-04T18:17:47.360+0000] {dag.py:3947} INFO - Setting next_dagrun for suez_canal_intelligence_pipeline to 2026-12-04 00:00:00+00:00, run_after=2026-12-05 00:00:00+00:00
+[2026-12-04T18:17:47.599+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/suez_canal_intelligence_dag.py took 0.426 seconds
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               

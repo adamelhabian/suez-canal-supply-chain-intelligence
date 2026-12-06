@@ -1,0 +1,2 @@
+CREATE OR REPLACE VIEW vw_chokepoint_overview AS SELECT l.portid, l.fullname, l.is_suez_canal, f.vessel_count_total, f.vessel_count_container, f.vessel_count_tanker, f.vessel_count_dry_bulk, f.industry_top1 FROM fact_chokepoint_snapshot f JOIN dim_location l ON f.location_key = l.location_key;
+CREATE OR REPLACE VIEW vw_macro_comparison AS SELECT year, country_code, indicator_code, indicator_name, value_num, is_2026_partial FROM fact_macro_indicators WHERE value_num IS NOT NULL;

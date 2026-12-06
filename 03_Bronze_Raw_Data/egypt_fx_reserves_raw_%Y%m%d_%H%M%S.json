@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "source": "World Bank FX and Reserves EGY",
+    "extracted_at": "2026-12-04T13:26:40.356738+00:00",
+    "status": "Actual"
+  },
+  "data": [
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2025",
+      "value": 48875494539.2689,
+      "source": "WorldBank_CBE_FX"
+    },
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2024",
+      "value": 44921341018.4659,
+      "source": "WorldBank_CBE_FX"
+    },
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2023",
+      "value": 33070180836.1374,
+      "source": "WorldBank_CBE_FX"
+    },
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2022",
+      "value": 32143926008.4606,
+      "source": "WorldBank_CBE_FX"
+    },
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2021",
+      "value": 39824388217.3615,
+      "source": "WorldBank_CBE_FX"
+    },
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2020",
+      "value": 38972812936.6707,
+      "source": "WorldBank_CBE_FX"
+    },
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2019",
+      "value": 44568837112.0669,
+      "source": "WorldBank_CBE_FX"
+    },
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2018",
+      "value": 41839242990.7097,
+      "source": "WorldBank_CBE_FX"
+    },
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2017",
+      "value": 36400242555.8255,
+      "source": "WorldBank_CBE_FX"
+    },
+    {
+      "indicator_code": "FI.RES.TOTL.CD",
+      "indicator_name": "Total_Reserves_USD",
+      "year": "2016",
+      "value": 23642691705.9677,
+      "source": "WorldBank_CBE_FX"
+    }
+  ]
+}

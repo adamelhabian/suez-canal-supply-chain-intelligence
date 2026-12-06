@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS dim_location (location_key SERIAL PRIMARY KEY, portid VARCHAR(50), portname VARCHAR(150), fullname VARCHAR(150), lat DOUBLE PRECISION, lon DOUBLE PRECISION, is_suez_canal BOOLEAN);
+CREATE TABLE IF NOT EXISTS fact_chokepoint_snapshot (location_key INT REFERENCES dim_location(location_key), vessel_count_total DOUBLE PRECISION, vessel_count_container DOUBLE PRECISION, vessel_count_tanker DOUBLE PRECISION, vessel_count_dry_bulk DOUBLE PRECISION, industry_top1 VARCHAR(150), source_name VARCHAR(100));
+CREATE TABLE IF NOT EXISTS fact_macro_indicators (country_code VARCHAR(10), indicator_code VARCHAR(50), indicator_name VARCHAR(200), year INT, value_num DOUBLE PRECISION, is_2026_partial BOOLEAN, source_name VARCHAR(100));

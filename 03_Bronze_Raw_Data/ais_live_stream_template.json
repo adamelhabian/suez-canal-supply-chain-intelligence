@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "source": "Live AIS External API Integration",
+    "api_key_configured": false,
+    "cutoff": "2026-12-04",
+    "updated_at": "2026-12-04T15:53:43.025675+00:00"
+  },
+  "vessels": [
+    {
+      "mmsi": "622110001",
+      "name": "EVER GIVEN",
+      "corridor": "Suez_Northbound",
+      "lat": 30.5852,
+      "lon": 32.2654,
+      "draft_m": 15.7,
+      "speed_knots": 11.2,
+      "cutoff": "2026-12-04"
+    },
+    {
+      "mmsi": "622110002",
+      "name": "CMA CGM ANTOINE",
+      "corridor": "Suez_Southbound",
+      "lat": 29.9668,
+      "lon": 32.5498,
+      "draft_m": 16.1,
+      "speed_knots": 10.5,
+      "cutoff": "2026-12-04"
+    },
+    {
+      "mmsi": "622110003",
+      "name": "MSC GULS UN",
+      "corridor": "Bitter_Lakes_Anchorage",
+      "lat": 30.3411,
+      "lon": 32.3551,
+      "draft_m": 14.8,
+      "speed_knots": 0.2,
+      "cutoff": "2026-12-04"
+    }
+  ]
+}

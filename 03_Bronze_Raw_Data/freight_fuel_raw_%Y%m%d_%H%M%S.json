@@ -1,0 +1,4569 @@
+{
+  "metadata": {
+    "source": "FRED Global Transport Fuel Proxy",
+    "extracted_at": "2026-12-04T15:36:08.236437+00:00",
+    "status": "Actual"
+  },
+  "data": [
+    {
+      "date": "2016-01-04",
+      "year": 2016,
+      "value": "2.028",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-01-11",
+      "year": 2016,
+      "value": "1.996",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-01-18",
+      "year": 2016,
+      "value": "1.914",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-01-25",
+      "year": 2016,
+      "value": "1.856",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-02-01",
+      "year": 2016,
+      "value": "1.822",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-02-08",
+      "year": 2016,
+      "value": "1.759",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-02-15",
+      "year": 2016,
+      "value": "1.724",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-02-22",
+      "year": 2016,
+      "value": "1.730",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-02-29",
+      "year": 2016,
+      "value": "1.783",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-03-07",
+      "year": 2016,
+      "value": "1.841",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-03-14",
+      "year": 2016,
+      "value": "1.961",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-03-21",
+      "year": 2016,
+      "value": "2.007",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-03-28",
+      "year": 2016,
+      "value": "2.066",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-04-04",
+      "year": 2016,
+      "value": "2.083",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-04-11",
+      "year": 2016,
+      "value": "2.069",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-04-18",
+      "year": 2016,
+      "value": "2.137",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-04-25",
+      "year": 2016,
+      "value": "2.162",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-05-02",
+      "year": 2016,
+      "value": "2.240",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-05-09",
+      "year": 2016,
+      "value": "2.220",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-05-16",
+      "year": 2016,
+      "value": "2.242",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-05-23",
+      "year": 2016,
+      "value": "2.300",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-05-30",
+      "year": 2016,
+      "value": "2.339",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-06-06",
+      "year": 2016,
+      "value": "2.381",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-06-13",
+      "year": 2016,
+      "value": "2.399",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-06-20",
+      "year": 2016,
+      "value": "2.353",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-06-27",
+      "year": 2016,
+      "value": "2.329",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-07-04",
+      "year": 2016,
+      "value": "2.291",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-07-11",
+      "year": 2016,
+      "value": "2.253",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-07-18",
+      "year": 2016,
+      "value": "2.230",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-07-25",
+      "year": 2016,
+      "value": "2.182",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-08-01",
+      "year": 2016,
+      "value": "2.159",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-08-08",
+      "year": 2016,
+      "value": "2.150",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-08-15",
+      "year": 2016,
+      "value": "2.149",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-08-22",
+      "year": 2016,
+      "value": "2.193",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-08-29",
+      "year": 2016,
+      "value": "2.237",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-09-05",
+      "year": 2016,
+      "value": "2.223",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-09-12",
+      "year": 2016,
+      "value": "2.202",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-09-19",
+      "year": 2016,
+      "value": "2.225",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-09-26",
+      "year": 2016,
+      "value": "2.224",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-10-03",
+      "year": 2016,
+      "value": "2.245",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-10-10",
+      "year": 2016,
+      "value": "2.272",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-10-17",
+      "year": 2016,
+      "value": "2.257",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-10-24",
+      "year": 2016,
+      "value": "2.243",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-10-31",
+      "year": 2016,
+      "value": "2.230",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-11-07",
+      "year": 2016,
+      "value": "2.233",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-11-14",
+      "year": 2016,
+      "value": "2.184",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-11-21",
+      "year": 2016,
+      "value": "2.155",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-11-28",
+      "year": 2016,
+      "value": "2.154",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-12-05",
+      "year": 2016,
+      "value": "2.208",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-12-12",
+      "year": 2016,
+      "value": "2.236",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-12-19",
+      "year": 2016,
+      "value": "2.264",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2016-12-26",
+      "year": 2016,
+      "value": "2.309",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-01-02",
+      "year": 2017,
+      "value": "2.377",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-01-09",
+      "year": 2017,
+      "value": "2.388",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-01-16",
+      "year": 2017,
+      "value": "2.358",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-01-23",
+      "year": 2017,
+      "value": "2.326",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-01-30",
+      "year": 2017,
+      "value": "2.296",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-02-06",
+      "year": 2017,
+      "value": "2.293",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-02-13",
+      "year": 2017,
+      "value": "2.307",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-02-20",
+      "year": 2017,
+      "value": "2.302",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-02-27",
+      "year": 2017,
+      "value": "2.314",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-03-06",
+      "year": 2017,
+      "value": "2.341",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-03-13",
+      "year": 2017,
+      "value": "2.323",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-03-20",
+      "year": 2017,
+      "value": "2.321",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-03-27",
+      "year": 2017,
+      "value": "2.315",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-04-03",
+      "year": 2017,
+      "value": "2.360",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-04-10",
+      "year": 2017,
+      "value": "2.424",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-04-17",
+      "year": 2017,
+      "value": "2.436",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-04-24",
+      "year": 2017,
+      "value": "2.449",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-05-01",
+      "year": 2017,
+      "value": "2.411",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-05-08",
+      "year": 2017,
+      "value": "2.372",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-05-15",
+      "year": 2017,
+      "value": "2.369",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-05-22",
+      "year": 2017,
+      "value": "2.399",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-05-29",
+      "year": 2017,
+      "value": "2.406",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-06-05",
+      "year": 2017,
+      "value": "2.414",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-06-12",
+      "year": 2017,
+      "value": "2.366",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-06-19",
+      "year": 2017,
+      "value": "2.318",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-06-26",
+      "year": 2017,
+      "value": "2.288",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-07-03",
+      "year": 2017,
+      "value": "2.260",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-07-10",
+      "year": 2017,
+      "value": "2.297",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-07-17",
+      "year": 2017,
+      "value": "2.278",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-07-24",
+      "year": 2017,
+      "value": "2.312",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-07-31",
+      "year": 2017,
+      "value": "2.352",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-08-07",
+      "year": 2017,
+      "value": "2.378",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-08-14",
+      "year": 2017,
+      "value": "2.384",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-08-21",
+      "year": 2017,
+      "value": "2.360",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-08-28",
+      "year": 2017,
+      "value": "2.399",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-09-04",
+      "year": 2017,
+      "value": "2.679",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-09-11",
+      "year": 2017,
+      "value": "2.685",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-09-18",
+      "year": 2017,
+      "value": "2.634",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-09-25",
+      "year": 2017,
+      "value": "2.583",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-10-02",
+      "year": 2017,
+      "value": "2.565",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-10-09",
+      "year": 2017,
+      "value": "2.504",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-10-16",
+      "year": 2017,
+      "value": "2.489",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-10-23",
+      "year": 2017,
+      "value": "2.479",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-10-30",
+      "year": 2017,
+      "value": "2.488",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-11-06",
+      "year": 2017,
+      "value": "2.561",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-11-13",
+      "year": 2017,
+      "value": "2.592",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-11-20",
+      "year": 2017,
+      "value": "2.568",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-11-27",
+      "year": 2017,
+      "value": "2.533",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-12-04",
+      "year": 2017,
+      "value": "2.500",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-12-11",
+      "year": 2017,
+      "value": "2.485",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-12-18",
+      "year": 2017,
+      "value": "2.450",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2017-12-25",
+      "year": 2017,
+      "value": "2.472",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-01-01",
+      "year": 2018,
+      "value": "2.520",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-01-08",
+      "year": 2018,
+      "value": "2.522",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-01-15",
+      "year": 2018,
+      "value": "2.557",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-01-22",
+      "year": 2018,
+      "value": "2.567",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-01-29",
+      "year": 2018,
+      "value": "2.607",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-02-05",
+      "year": 2018,
+      "value": "2.637",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-02-12",
+      "year": 2018,
+      "value": "2.607",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-02-19",
+      "year": 2018,
+      "value": "2.557",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-02-26",
+      "year": 2018,
+      "value": "2.548",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-03-05",
+      "year": 2018,
+      "value": "2.560",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-03-12",
+      "year": 2018,
+      "value": "2.559",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-03-19",
+      "year": 2018,
+      "value": "2.598",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-03-26",
+      "year": 2018,
+      "value": "2.648",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-04-02",
+      "year": 2018,
+      "value": "2.700",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-04-09",
+      "year": 2018,
+      "value": "2.694",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-04-16",
+      "year": 2018,
+      "value": "2.747",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-04-23",
+      "year": 2018,
+      "value": "2.798",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-04-30",
+      "year": 2018,
+      "value": "2.846",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-05-07",
+      "year": 2018,
+      "value": "2.845",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-05-14",
+      "year": 2018,
+      "value": "2.873",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-05-21",
+      "year": 2018,
+      "value": "2.923",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-05-28",
+      "year": 2018,
+      "value": "2.962",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-06-04",
+      "year": 2018,
+      "value": "2.940",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-06-11",
+      "year": 2018,
+      "value": "2.911",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-06-18",
+      "year": 2018,
+      "value": "2.879",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-06-25",
+      "year": 2018,
+      "value": "2.833",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-07-02",
+      "year": 2018,
+      "value": "2.844",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-07-09",
+      "year": 2018,
+      "value": "2.857",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-07-16",
+      "year": 2018,
+      "value": "2.865",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-07-23",
+      "year": 2018,
+      "value": "2.831",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-07-30",
+      "year": 2018,
+      "value": "2.846",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-08-06",
+      "year": 2018,
+      "value": "2.852",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-08-13",
+      "year": 2018,
+      "value": "2.843",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-08-20",
+      "year": 2018,
+      "value": "2.821",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-08-27",
+      "year": 2018,
+      "value": "2.827",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-09-03",
+      "year": 2018,
+      "value": "2.824",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-09-10",
+      "year": 2018,
+      "value": "2.833",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-09-17",
+      "year": 2018,
+      "value": "2.841",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-09-24",
+      "year": 2018,
+      "value": "2.844",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-10-01",
+      "year": 2018,
+      "value": "2.866",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-10-08",
+      "year": 2018,
+      "value": "2.903",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-10-15",
+      "year": 2018,
+      "value": "2.879",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-10-22",
+      "year": 2018,
+      "value": "2.841",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-10-29",
+      "year": 2018,
+      "value": "2.811",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-11-05",
+      "year": 2018,
+      "value": "2.753",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-11-12",
+      "year": 2018,
+      "value": "2.686",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-11-19",
+      "year": 2018,
+      "value": "2.611",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-11-26",
+      "year": 2018,
+      "value": "2.539",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-12-03",
+      "year": 2018,
+      "value": "2.451",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-12-10",
+      "year": 2018,
+      "value": "2.421",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-12-17",
+      "year": 2018,
+      "value": "2.369",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-12-24",
+      "year": 2018,
+      "value": "2.321",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2018-12-31",
+      "year": 2018,
+      "value": "2.266",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-01-07",
+      "year": 2019,
+      "value": "2.237",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-01-14",
+      "year": 2019,
+      "value": "2.247",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-01-21",
+      "year": 2019,
+      "value": "2.251",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-01-28",
+      "year": 2019,
+      "value": "2.256",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-02-04",
+      "year": 2019,
+      "value": "2.254",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-02-11",
+      "year": 2019,
+      "value": "2.276",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-02-18",
+      "year": 2019,
+      "value": "2.317",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-02-25",
+      "year": 2019,
+      "value": "2.390",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-03-04",
+      "year": 2019,
+      "value": "2.422",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-03-11",
+      "year": 2019,
+      "value": "2.471",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-03-18",
+      "year": 2019,
+      "value": "2.548",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-03-25",
+      "year": 2019,
+      "value": "2.623",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-04-01",
+      "year": 2019,
+      "value": "2.691",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-04-08",
+      "year": 2019,
+      "value": "2.745",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-04-15",
+      "year": 2019,
+      "value": "2.828",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-04-22",
+      "year": 2019,
+      "value": "2.841",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-04-29",
+      "year": 2019,
+      "value": "2.887",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-05-06",
+      "year": 2019,
+      "value": "2.897",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-05-13",
+      "year": 2019,
+      "value": "2.866",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-05-20",
+      "year": 2019,
+      "value": "2.852",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-05-27",
+      "year": 2019,
+      "value": "2.822",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-06-03",
+      "year": 2019,
+      "value": "2.807",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-06-10",
+      "year": 2019,
+      "value": "2.732",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-06-17",
+      "year": 2019,
+      "value": "2.670",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-06-24",
+      "year": 2019,
+      "value": "2.654",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-07-01",
+      "year": 2019,
+      "value": "2.713",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-07-08",
+      "year": 2019,
+      "value": "2.743",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-07-15",
+      "year": 2019,
+      "value": "2.779",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-07-22",
+      "year": 2019,
+      "value": "2.750",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-07-29",
+      "year": 2019,
+      "value": "2.715",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-08-05",
+      "year": 2019,
+      "value": "2.688",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-08-12",
+      "year": 2019,
+      "value": "2.624",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-08-19",
+      "year": 2019,
+      "value": "2.598",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-08-26",
+      "year": 2019,
+      "value": "2.574",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-09-02",
+      "year": 2019,
+      "value": "2.563",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-09-09",
+      "year": 2019,
+      "value": "2.550",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-09-16",
+      "year": 2019,
+      "value": "2.552",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-09-23",
+      "year": 2019,
+      "value": "2.654",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-09-30",
+      "year": 2019,
+      "value": "2.642",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-10-07",
+      "year": 2019,
+      "value": "2.645",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-10-14",
+      "year": 2019,
+      "value": "2.629",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-10-21",
+      "year": 2019,
+      "value": "2.638",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-10-28",
+      "year": 2019,
+      "value": "2.596",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-11-04",
+      "year": 2019,
+      "value": "2.605",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-11-11",
+      "year": 2019,
+      "value": "2.615",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-11-18",
+      "year": 2019,
+      "value": "2.592",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-11-25",
+      "year": 2019,
+      "value": "2.579",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-12-02",
+      "year": 2019,
+      "value": "2.575",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-12-09",
+      "year": 2019,
+      "value": "2.561",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-12-16",
+      "year": 2019,
+      "value": "2.536",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-12-23",
+      "year": 2019,
+      "value": "2.532",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2019-12-30",
+      "year": 2019,
+      "value": "2.571",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-01-06",
+      "year": 2020,
+      "value": "2.578",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-01-13",
+      "year": 2020,
+      "value": "2.570",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-01-20",
+      "year": 2020,
+      "value": "2.537",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-01-27",
+      "year": 2020,
+      "value": "2.506",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-02-03",
+      "year": 2020,
+      "value": "2.455",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-02-10",
+      "year": 2020,
+      "value": "2.419",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-02-17",
+      "year": 2020,
+      "value": "2.428",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-02-24",
+      "year": 2020,
+      "value": "2.466",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-03-02",
+      "year": 2020,
+      "value": "2.423",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-03-09",
+      "year": 2020,
+      "value": "2.375",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-03-16",
+      "year": 2020,
+      "value": "2.248",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-03-23",
+      "year": 2020,
+      "value": "2.120",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-03-30",
+      "year": 2020,
+      "value": "2.005",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-04-06",
+      "year": 2020,
+      "value": "1.924",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-04-13",
+      "year": 2020,
+      "value": "1.853",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-04-20",
+      "year": 2020,
+      "value": "1.812",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-04-27",
+      "year": 2020,
+      "value": "1.773",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-05-04",
+      "year": 2020,
+      "value": "1.789",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-05-11",
+      "year": 2020,
+      "value": "1.851",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-05-18",
+      "year": 2020,
+      "value": "1.878",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-05-25",
+      "year": 2020,
+      "value": "1.960",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-06-01",
+      "year": 2020,
+      "value": "1.974",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-06-08",
+      "year": 2020,
+      "value": "2.036",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-06-15",
+      "year": 2020,
+      "value": "2.098",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-06-22",
+      "year": 2020,
+      "value": "2.129",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-06-29",
+      "year": 2020,
+      "value": "2.174",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-07-06",
+      "year": 2020,
+      "value": "2.177",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-07-13",
+      "year": 2020,
+      "value": "2.195",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-07-20",
+      "year": 2020,
+      "value": "2.186",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-07-27",
+      "year": 2020,
+      "value": "2.175",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-08-03",
+      "year": 2020,
+      "value": "2.176",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-08-10",
+      "year": 2020,
+      "value": "2.166",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-08-17",
+      "year": 2020,
+      "value": "2.166",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-08-24",
+      "year": 2020,
+      "value": "2.182",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-08-31",
+      "year": 2020,
+      "value": "2.222",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-09-07",
+      "year": 2020,
+      "value": "2.211",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-09-14",
+      "year": 2020,
+      "value": "2.183",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-09-21",
+      "year": 2020,
+      "value": "2.168",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-09-28",
+      "year": 2020,
+      "value": "2.169",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-10-05",
+      "year": 2020,
+      "value": "2.172",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-10-12",
+      "year": 2020,
+      "value": "2.167",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-10-19",
+      "year": 2020,
+      "value": "2.150",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-10-26",
+      "year": 2020,
+      "value": "2.143",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-11-02",
+      "year": 2020,
+      "value": "2.112",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-11-09",
+      "year": 2020,
+      "value": "2.096",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-11-16",
+      "year": 2020,
+      "value": "2.111",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-11-23",
+      "year": 2020,
+      "value": "2.102",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-11-30",
+      "year": 2020,
+      "value": "2.120",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-12-07",
+      "year": 2020,
+      "value": "2.156",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-12-14",
+      "year": 2020,
+      "value": "2.158",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-12-21",
+      "year": 2020,
+      "value": "2.224",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2020-12-28",
+      "year": 2020,
+      "value": "2.243",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-01-04",
+      "year": 2021,
+      "value": "2.249",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-01-11",
+      "year": 2021,
+      "value": "2.317",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-01-18",
+      "year": 2021,
+      "value": "2.379",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-01-25",
+      "year": 2021,
+      "value": "2.392",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-02-01",
+      "year": 2021,
+      "value": "2.409",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-02-08",
+      "year": 2021,
+      "value": "2.461",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-02-15",
+      "year": 2021,
+      "value": "2.501",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-02-22",
+      "year": 2021,
+      "value": "2.633",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-03-01",
+      "year": 2021,
+      "value": "2.711",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-03-08",
+      "year": 2021,
+      "value": "2.771",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-03-15",
+      "year": 2021,
+      "value": "2.853",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-03-22",
+      "year": 2021,
+      "value": "2.865",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-03-29",
+      "year": 2021,
+      "value": "2.852",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-04-05",
+      "year": 2021,
+      "value": "2.857",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-04-12",
+      "year": 2021,
+      "value": "2.849",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-04-19",
+      "year": 2021,
+      "value": "2.855",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-04-26",
+      "year": 2021,
+      "value": "2.872",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-05-03",
+      "year": 2021,
+      "value": "2.890",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-05-10",
+      "year": 2021,
+      "value": "2.961",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-05-17",
+      "year": 2021,
+      "value": "3.028",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-05-24",
+      "year": 2021,
+      "value": "3.020",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-05-31",
+      "year": 2021,
+      "value": "3.027",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-06-07",
+      "year": 2021,
+      "value": "3.035",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-06-14",
+      "year": 2021,
+      "value": "3.069",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-06-21",
+      "year": 2021,
+      "value": "3.060",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-06-28",
+      "year": 2021,
+      "value": "3.091",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-07-05",
+      "year": 2021,
+      "value": "3.122",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-07-12",
+      "year": 2021,
+      "value": "3.133",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-07-19",
+      "year": 2021,
+      "value": "3.153",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-07-26",
+      "year": 2021,
+      "value": "3.136",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-08-02",
+      "year": 2021,
+      "value": "3.159",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-08-09",
+      "year": 2021,
+      "value": "3.172",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-08-16",
+      "year": 2021,
+      "value": "3.174",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-08-23",
+      "year": 2021,
+      "value": "3.145",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-08-30",
+      "year": 2021,
+      "value": "3.139",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-09-06",
+      "year": 2021,
+      "value": "3.176",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-09-13",
+      "year": 2021,
+      "value": "3.165",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-09-20",
+      "year": 2021,
+      "value": "3.184",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-09-27",
+      "year": 2021,
+      "value": "3.175",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-10-04",
+      "year": 2021,
+      "value": "3.190",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-10-11",
+      "year": 2021,
+      "value": "3.267",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-10-18",
+      "year": 2021,
+      "value": "3.322",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-10-25",
+      "year": 2021,
+      "value": "3.383",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-11-01",
+      "year": 2021,
+      "value": "3.390",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-11-08",
+      "year": 2021,
+      "value": "3.410",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-11-15",
+      "year": 2021,
+      "value": "3.399",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-11-22",
+      "year": 2021,
+      "value": "3.395",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-11-29",
+      "year": 2021,
+      "value": "3.380",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-12-06",
+      "year": 2021,
+      "value": "3.341",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-12-13",
+      "year": 2021,
+      "value": "3.315",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-12-20",
+      "year": 2021,
+      "value": "3.295",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2021-12-27",
+      "year": 2021,
+      "value": "3.275",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-01-03",
+      "year": 2022,
+      "value": "3.281",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-01-10",
+      "year": 2022,
+      "value": "3.295",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-01-17",
+      "year": 2022,
+      "value": "3.306",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-01-24",
+      "year": 2022,
+      "value": "3.323",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-01-31",
+      "year": 2022,
+      "value": "3.368",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-02-07",
+      "year": 2022,
+      "value": "3.444",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-02-14",
+      "year": 2022,
+      "value": "3.487",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-02-21",
+      "year": 2022,
+      "value": "3.530",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-02-28",
+      "year": 2022,
+      "value": "3.608",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-03-07",
+      "year": 2022,
+      "value": "4.102",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-03-14",
+      "year": 2022,
+      "value": "4.315",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-03-21",
+      "year": 2022,
+      "value": "4.239",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-03-28",
+      "year": 2022,
+      "value": "4.231",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-04-04",
+      "year": 2022,
+      "value": "4.170",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-04-11",
+      "year": 2022,
+      "value": "4.091",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-04-18",
+      "year": 2022,
+      "value": "4.066",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-04-25",
+      "year": 2022,
+      "value": "4.107",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-05-02",
+      "year": 2022,
+      "value": "4.182",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-05-09",
+      "year": 2022,
+      "value": "4.328",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-05-16",
+      "year": 2022,
+      "value": "4.491",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-05-23",
+      "year": 2022,
+      "value": "4.593",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-05-30",
+      "year": 2022,
+      "value": "4.624",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-06-06",
+      "year": 2022,
+      "value": "4.876",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-06-13",
+      "year": 2022,
+      "value": "5.006",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-06-20",
+      "year": 2022,
+      "value": "4.962",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-06-27",
+      "year": 2022,
+      "value": "4.872",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-07-04",
+      "year": 2022,
+      "value": "4.771",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-07-11",
+      "year": 2022,
+      "value": "4.646",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-07-18",
+      "year": 2022,
+      "value": "4.490",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-07-25",
+      "year": 2022,
+      "value": "4.330",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-08-01",
+      "year": 2022,
+      "value": "4.192",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-08-08",
+      "year": 2022,
+      "value": "4.038",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-08-15",
+      "year": 2022,
+      "value": "3.938",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-08-22",
+      "year": 2022,
+      "value": "3.880",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-08-29",
+      "year": 2022,
+      "value": "3.827",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-09-05",
+      "year": 2022,
+      "value": "3.746",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-09-12",
+      "year": 2022,
+      "value": "3.690",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-09-19",
+      "year": 2022,
+      "value": "3.654",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-09-26",
+      "year": 2022,
+      "value": "3.711",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-10-03",
+      "year": 2022,
+      "value": "3.782",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-10-10",
+      "year": 2022,
+      "value": "3.912",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-10-17",
+      "year": 2022,
+      "value": "3.871",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-10-24",
+      "year": 2022,
+      "value": "3.769",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-10-31",
+      "year": 2022,
+      "value": "3.742",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-11-07",
+      "year": 2022,
+      "value": "3.796",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-11-14",
+      "year": 2022,
+      "value": "3.762",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-11-21",
+      "year": 2022,
+      "value": "3.648",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-11-28",
+      "year": 2022,
+      "value": "3.534",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-12-05",
+      "year": 2022,
+      "value": "3.390",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-12-12",
+      "year": 2022,
+      "value": "3.239",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-12-19",
+      "year": 2022,
+      "value": "3.120",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2022-12-26",
+      "year": 2022,
+      "value": "3.091",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-01-02",
+      "year": 2023,
+      "value": "3.223",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-01-09",
+      "year": 2023,
+      "value": "3.259",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-01-16",
+      "year": 2023,
+      "value": "3.310",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-01-23",
+      "year": 2023,
+      "value": "3.415",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-01-30",
+      "year": 2023,
+      "value": "3.489",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-02-06",
+      "year": 2023,
+      "value": "3.444",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-02-13",
+      "year": 2023,
+      "value": "3.390",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-02-20",
+      "year": 2023,
+      "value": "3.379",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-02-27",
+      "year": 2023,
+      "value": "3.342",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-03-06",
+      "year": 2023,
+      "value": "3.389",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-03-13",
+      "year": 2023,
+      "value": "3.456",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-03-20",
+      "year": 2023,
+      "value": "3.422",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-03-27",
+      "year": 2023,
+      "value": "3.421",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-04-03",
+      "year": 2023,
+      "value": "3.497",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-04-10",
+      "year": 2023,
+      "value": "3.596",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-04-17",
+      "year": 2023,
+      "value": "3.663",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-04-24",
+      "year": 2023,
+      "value": "3.656",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-05-01",
+      "year": 2023,
+      "value": "3.600",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-05-08",
+      "year": 2023,
+      "value": "3.533",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-05-15",
+      "year": 2023,
+      "value": "3.536",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-05-22",
+      "year": 2023,
+      "value": "3.534",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-05-29",
+      "year": 2023,
+      "value": "3.571",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-06-05",
+      "year": 2023,
+      "value": "3.541",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-06-12",
+      "year": 2023,
+      "value": "3.595",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-06-19",
+      "year": 2023,
+      "value": "3.577",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-06-26",
+      "year": 2023,
+      "value": "3.571",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-07-03",
+      "year": 2023,
+      "value": "3.527",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-07-10",
+      "year": 2023,
+      "value": "3.546",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-07-17",
+      "year": 2023,
+      "value": "3.559",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-07-24",
+      "year": 2023,
+      "value": "3.596",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-07-31",
+      "year": 2023,
+      "value": "3.757",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-08-07",
+      "year": 2023,
+      "value": "3.828",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-08-14",
+      "year": 2023,
+      "value": "3.850",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-08-21",
+      "year": 2023,
+      "value": "3.868",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-08-28",
+      "year": 2023,
+      "value": "3.813",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-09-04",
+      "year": 2023,
+      "value": "3.807",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-09-11",
+      "year": 2023,
+      "value": "3.822",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-09-18",
+      "year": 2023,
+      "value": "3.878",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-09-25",
+      "year": 2023,
+      "value": "3.837",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-10-02",
+      "year": 2023,
+      "value": "3.798",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-10-09",
+      "year": 2023,
+      "value": "3.684",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-10-16",
+      "year": 2023,
+      "value": "3.576",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-10-23",
+      "year": 2023,
+      "value": "3.533",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-10-30",
+      "year": 2023,
+      "value": "3.473",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-11-06",
+      "year": 2023,
+      "value": "3.396",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-11-13",
+      "year": 2023,
+      "value": "3.349",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-11-20",
+      "year": 2023,
+      "value": "3.289",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-11-27",
+      "year": 2023,
+      "value": "3.238",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-12-04",
+      "year": 2023,
+      "value": "3.231",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-12-11",
+      "year": 2023,
+      "value": "3.136",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-12-18",
+      "year": 2023,
+      "value": "3.053",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2023-12-25",
+      "year": 2023,
+      "value": "3.116",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-01-01",
+      "year": 2024,
+      "value": "3.089",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-01-08",
+      "year": 2024,
+      "value": "3.073",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-01-15",
+      "year": 2024,
+      "value": "3.058",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-01-22",
+      "year": 2024,
+      "value": "3.062",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-01-29",
+      "year": 2024,
+      "value": "3.095",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-02-05",
+      "year": 2024,
+      "value": "3.136",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-02-12",
+      "year": 2024,
+      "value": "3.192",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-02-19",
+      "year": 2024,
+      "value": "3.269",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-02-26",
+      "year": 2024,
+      "value": "3.249",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-03-04",
+      "year": 2024,
+      "value": "3.350",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-03-11",
+      "year": 2024,
+      "value": "3.376",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-03-18",
+      "year": 2024,
+      "value": "3.453",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-03-25",
+      "year": 2024,
+      "value": "3.523",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-04-01",
+      "year": 2024,
+      "value": "3.517",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-04-08",
+      "year": 2024,
+      "value": "3.591",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-04-15",
+      "year": 2024,
+      "value": "3.628",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-04-22",
+      "year": 2024,
+      "value": "3.668",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-04-29",
+      "year": 2024,
+      "value": "3.653",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-05-06",
+      "year": 2024,
+      "value": "3.643",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-05-13",
+      "year": 2024,
+      "value": "3.608",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-05-20",
+      "year": 2024,
+      "value": "3.584",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-05-27",
+      "year": 2024,
+      "value": "3.577",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-06-03",
+      "year": 2024,
+      "value": "3.516",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-06-10",
+      "year": 2024,
+      "value": "3.429",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-06-17",
+      "year": 2024,
+      "value": "3.435",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-06-24",
+      "year": 2024,
+      "value": "3.438",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-07-01",
+      "year": 2024,
+      "value": "3.479",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-07-08",
+      "year": 2024,
+      "value": "3.489",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-07-15",
+      "year": 2024,
+      "value": "3.496",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-07-22",
+      "year": 2024,
+      "value": "3.471",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-07-29",
+      "year": 2024,
+      "value": "3.484",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-08-05",
+      "year": 2024,
+      "value": "3.448",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-08-12",
+      "year": 2024,
+      "value": "3.414",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-08-19",
+      "year": 2024,
+      "value": "3.382",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-08-26",
+      "year": 2024,
+      "value": "3.313",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-09-02",
+      "year": 2024,
+      "value": "3.289",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-09-09",
+      "year": 2024,
+      "value": "3.236",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-09-16",
+      "year": 2024,
+      "value": "3.180",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-09-23",
+      "year": 2024,
+      "value": "3.185",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-09-30",
+      "year": 2024,
+      "value": "3.179",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-10-07",
+      "year": 2024,
+      "value": "3.136",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-10-14",
+      "year": 2024,
+      "value": "3.171",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-10-21",
+      "year": 2024,
+      "value": "3.144",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-10-28",
+      "year": 2024,
+      "value": "3.097",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-11-04",
+      "year": 2024,
+      "value": "3.069",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-11-11",
+      "year": 2024,
+      "value": "3.052",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-11-18",
+      "year": 2024,
+      "value": "3.046",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-11-25",
+      "year": 2024,
+      "value": "3.044",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-12-02",
+      "year": 2024,
+      "value": "3.034",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-12-09",
+      "year": 2024,
+      "value": "3.008",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-12-16",
+      "year": 2024,
+      "value": "3.016",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-12-23",
+      "year": 2024,
+      "value": "3.024",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2024-12-30",
+      "year": 2024,
+      "value": "3.006",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-01-06",
+      "year": 2025,
+      "value": "3.047",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-01-13",
+      "year": 2025,
+      "value": "3.043",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-01-20",
+      "year": 2025,
+      "value": "3.109",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-01-27",
+      "year": 2025,
+      "value": "3.103",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-02-03",
+      "year": 2025,
+      "value": "3.082",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-02-10",
+      "year": 2025,
+      "value": "3.128",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-02-17",
+      "year": 2025,
+      "value": "3.148",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-02-24",
+      "year": 2025,
+      "value": "3.125",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-03-03",
+      "year": 2025,
+      "value": "3.078",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-03-10",
+      "year": 2025,
+      "value": "3.069",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-03-17",
+      "year": 2025,
+      "value": "3.058",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-03-24",
+      "year": 2025,
+      "value": "3.115",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-03-31",
+      "year": 2025,
+      "value": "3.162",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-04-07",
+      "year": 2025,
+      "value": "3.243",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-04-14",
+      "year": 2025,
+      "value": "3.168",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-04-21",
+      "year": 2025,
+      "value": "3.141",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-04-28",
+      "year": 2025,
+      "value": "3.133",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-05-05",
+      "year": 2025,
+      "value": "3.147",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-05-12",
+      "year": 2025,
+      "value": "3.120",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-05-19",
+      "year": 2025,
+      "value": "3.173",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-05-26",
+      "year": 2025,
+      "value": "3.160",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-06-02",
+      "year": 2025,
+      "value": "3.127",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-06-09",
+      "year": 2025,
+      "value": "3.108",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-06-16",
+      "year": 2025,
+      "value": "3.139",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-06-23",
+      "year": 2025,
+      "value": "3.213",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-06-30",
+      "year": 2025,
+      "value": "3.164",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-07-07",
+      "year": 2025,
+      "value": "3.125",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-07-14",
+      "year": 2025,
+      "value": "3.130",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-07-21",
+      "year": 2025,
+      "value": "3.121",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-07-28",
+      "year": 2025,
+      "value": "3.123",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-08-04",
+      "year": 2025,
+      "value": "3.140",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-08-11",
+      "year": 2025,
+      "value": "3.118",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-08-18",
+      "year": 2025,
+      "value": "3.125",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-08-25",
+      "year": 2025,
+      "value": "3.147",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-09-01",
+      "year": 2025,
+      "value": "3.177",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-09-08",
+      "year": 2025,
+      "value": "3.192",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-09-15",
+      "year": 2025,
+      "value": "3.168",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-09-22",
+      "year": 2025,
+      "value": "3.173",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-09-29",
+      "year": 2025,
+      "value": "3.118",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-10-06",
+      "year": 2025,
+      "value": "3.124",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-10-13",
+      "year": 2025,
+      "value": "3.061",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-10-20",
+      "year": 2025,
+      "value": "3.019",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-10-27",
+      "year": 2025,
+      "value": "3.035",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-11-03",
+      "year": 2025,
+      "value": "3.019",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-11-10",
+      "year": 2025,
+      "value": "3.056",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-11-17",
+      "year": 2025,
+      "value": "3.062",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-11-24",
+      "year": 2025,
+      "value": "3.061",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-12-01",
+      "year": 2025,
+      "value": "2.985",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-12-08",
+      "year": 2025,
+      "value": "2.940",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-12-15",
+      "year": 2025,
+      "value": "2.895",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-12-22",
+      "year": 2025,
+      "value": "2.841",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2025-12-29",
+      "year": 2025,
+      "value": "2.811",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-01-05",
+      "year": 2026,
+      "value": "2.796",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-01-12",
+      "year": 2026,
+      "value": "2.779",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-01-19",
+      "year": 2026,
+      "value": "2.806",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-01-26",
+      "year": 2026,
+      "value": "2.853",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-02-02",
+      "year": 2026,
+      "value": "2.867",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-02-09",
+      "year": 2026,
+      "value": "2.902",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-02-16",
+      "year": 2026,
+      "value": "2.924",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-02-23",
+      "year": 2026,
+      "value": "2.937",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-03-02",
+      "year": 2026,
+      "value": "3.015",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-03-09",
+      "year": 2026,
+      "value": "3.502",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-03-16",
+      "year": 2026,
+      "value": "3.720",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-03-23",
+      "year": 2026,
+      "value": "3.961",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-03-30",
+      "year": 2026,
+      "value": "3.990",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-04-06",
+      "year": 2026,
+      "value": "4.120",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-04-13",
+      "year": 2026,
+      "value": "4.123",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-04-20",
+      "year": 2026,
+      "value": "4.044",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-04-27",
+      "year": 2026,
+      "value": "4.123",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-05-04",
+      "year": 2026,
+      "value": "4.452",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-05-11",
+      "year": 2026,
+      "value": "4.500",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-05-18",
+      "year": 2026,
+      "value": "4.490",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-05-25",
+      "year": 2026,
+      "value": "4.475",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-06-01",
+      "year": 2026,
+      "value": "4.305",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-06-08",
+      "year": 2026,
+      "value": "4.146",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-06-15",
+      "year": 2026,
+      "value": "4.052",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-06-22",
+      "year": 2026,
+      "value": "3.914",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-06-29",
+      "year": 2026,
+      "value": "3.831",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-07-06",
+      "year": 2026,
+      "value": "3.777",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-07-13",
+      "year": 2026,
+      "value": "3.855",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-07-20",
+      "year": 2026,
+      "value": "4.001",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-07-27",
+      "year": 2026,
+      "value": "4.096",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-08-03",
+      "year": 2026,
+      "value": "4.079",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-08-10",
+      "year": 2026,
+      "value": "4.006",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-08-17",
+      "year": 2026,
+      "value": "4.049",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-08-24",
+      "year": 2026,
+      "value": "4.085",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-08-31",
+      "year": 2026,
+      "value": "4.071",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-09-07",
+      "year": 2026,
+      "value": "4.157",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-09-14",
+      "year": 2026,
+      "value": "4.319",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-09-21",
+      "year": 2026,
+      "value": "4.478",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-09-28",
+      "year": 2026,
+      "value": "4.465",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-10-05",
+      "year": 2026,
+      "value": "4.354",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-10-12",
+      "year": 2026,
+      "value": "4.331",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-10-19",
+      "year": 2026,
+      "value": "4.284",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-10-26",
+      "year": 2026,
+      "value": "4.269",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-11-02",
+      "year": 2026,
+      "value": "4.153",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-11-09",
+      "year": 2026,
+      "value": "3.995",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-11-16",
+      "year": 2026,
+      "value": "3.805",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-11-23",
+      "year": 2026,
+      "value": "3.642",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    },
+    {
+      "date": "2026-11-30",
+      "year": 2026,
+      "value": "3.505",
+      "indicator_code": "GASREGW",
+      "indicator_name": "US_Global_Transport_Fuel_Proxy_USD",
+      "source": "FRED_Transport_Fuel"
+    }
+  ]
+}

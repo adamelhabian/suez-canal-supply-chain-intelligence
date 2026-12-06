@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "source": "Suez Canal Authority Series (2016-2026 Partial through 2026-12-04)",
+    "cutoff": "2026-12-04",
+    "updated_at": "2026-12-04T15:51:42.609580+00:00"
+  },
+  "records": [
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2016,
+      "value": 5.0,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2017,
+      "value": 5.3,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2018,
+      "value": 5.7,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2019,
+      "value": 5.8,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2020,
+      "value": 5.61,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2021,
+      "value": 6.3,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2022,
+      "value": 7.9,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2023,
+      "value": 10.25,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2024,
+      "value": 3.99,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2025,
+      "value": 4.2,
+      "is_partial_2026": false
+    },
+    {
+      "country_code": "EGY",
+      "indicator_code": "SCA_TRANSIT_REVENUE_USD_B",
+      "indicator_name": "Suez_Canal_Transit_Revenues_Billion_USD",
+      "year": 2026,
+      "value": 3.85,
+      "is_partial_2026": true
+    }
+  ]
+}
